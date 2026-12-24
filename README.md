@@ -1,3 +1,21 @@
+<!-- project-guide -->
+# Relational databases · SQL exercises
+
+[Browse source](https://github.com/PrShivashish/DBMS-SQL/tree/main) · [Commit history](https://github.com/PrShivashish/DBMS-SQL/commits/main/)
+
+Review the SQL basics notebook, then compare the indexing example with the notes on query behaviour.
+
+<details>
+<summary><strong>Follow the implementation</strong></summary>
+
+[DBMS_Basics.ipynb](./DBMS_Basics.ipynb) → [DBMS_INDEXING.py](./DBMS_INDEXING.py) → [DBMS_NOTES.txt](./DBMS_NOTES.txt)
+
+</details>
+
+<!-- /project-guide -->
+
+---
+
 # 🗄️ DBMS & SQL Mastery: The Code Vault
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white)
